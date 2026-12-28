@@ -1,7 +1,7 @@
 """Random excuse generator: a tiny project for practicing Git and GitHub."""
 import random
 
-WHO = ["My cat", "My Wi-Fi", "A software update", "My neighbor's parrot"]
+WHO = ["My cat", "My Wi-Fi", "A software update", "My neighbor's parrot", "My toaster"]
 DID = ["deleted", "ate", "encrypted", "unplugged"]
 WHAT = ["my homework", "the project files", "my alarm clock", "the router"]
 
