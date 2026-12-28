@@ -11,7 +11,9 @@ def make_excuse():
 
 
 if __name__ == "__main__":
-    print(make_excuse())
+    count = int(input("How many excuses? "))
+    for _ in range(count):
+        print(make_excuse())
 
 # Ideas for your first contributions:
 #   1. Add more words to the lists
